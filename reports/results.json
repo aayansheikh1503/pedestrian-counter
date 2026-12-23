@@ -1,0 +1,303 @@
+{
+  "detector": "yolo11s.pt @ 960px",
+  "sequences": {
+    "MOT17-02": {
+      "frames": 600,
+      "detector_fps_cpu": 5.51,
+      "gt": {
+        "unique": 58,
+        "line": {
+          "in": 1,
+          "out": 10,
+          "total": 11
+        }
+      },
+      "full (Kalman + two-stage)": {
+        "MOTA": 0.272,
+        "IDF1": 0.399,
+        "ID_switches": 18,
+        "det_precision": 0.915,
+        "det_recall": 0.301,
+        "unique": 52,
+        "line": {
+          "in": 1,
+          "out": 9,
+          "total": 10
+        },
+        "tracker_fps": 1696
+      },
+      "no second stage": {
+        "MOTA": 0.231,
+        "IDF1": 0.346,
+        "ID_switches": 23,
+        "det_precision": 0.93,
+        "det_recall": 0.251,
+        "unique": 46,
+        "line": {
+          "in": 1,
+          "out": 8,
+          "total": 9
+        },
+        "tracker_fps": 2029
+      },
+      "no Kalman (last box)": {
+        "MOTA": 0.225,
+        "IDF1": 0.361,
+        "ID_switches": 29,
+        "det_precision": 0.796,
+        "det_recall": 0.305,
+        "unique": 51,
+        "line": {
+          "in": 1,
+          "out": 9,
+          "total": 10
+        },
+        "tracker_fps": 2220
+      }
+    },
+    "MOT17-04": {
+      "frames": 1050,
+      "detector_fps_cpu": 5.62,
+      "gt": {
+        "unique": 83,
+        "line": {
+          "in": 8,
+          "out": 5,
+          "total": 13
+        }
+      },
+      "full (Kalman + two-stage)": {
+        "MOTA": 0.34,
+        "IDF1": 0.493,
+        "ID_switches": 15,
+        "det_precision": 0.915,
+        "det_recall": 0.375,
+        "unique": 60,
+        "line": {
+          "in": 9,
+          "out": 5,
+          "total": 14
+        },
+        "tracker_fps": 865
+      },
+      "no second stage": {
+        "MOTA": 0.263,
+        "IDF1": 0.407,
+        "ID_switches": 20,
+        "det_precision": 0.932,
+        "det_recall": 0.285,
+        "unique": 62,
+        "line": {
+          "in": 8,
+          "out": 4,
+          "total": 12
+        },
+        "tracker_fps": 1422
+      },
+      "no Kalman (last box)": {
+        "MOTA": 0.336,
+        "IDF1": 0.492,
+        "ID_switches": 15,
+        "det_precision": 0.88,
+        "det_recall": 0.39,
+        "unique": 58,
+        "line": {
+          "in": 9,
+          "out": 5,
+          "total": 14
+        },
+        "tracker_fps": 2087
+      }
+    },
+    "MOT17-05": {
+      "frames": 837,
+      "detector_fps_cpu": 4.51,
+      "gt": {
+        "unique": 109
+      },
+      "full (Kalman + two-stage)": {
+        "MOTA": 0.465,
+        "IDF1": 0.589,
+        "ID_switches": 84,
+        "det_precision": 0.832,
+        "det_recall": 0.598,
+        "unique": 100,
+        "tracker_fps": 2522
+      },
+      "no second stage": {
+        "MOTA": 0.469,
+        "IDF1": 0.598,
+        "ID_switches": 76,
+        "det_precision": 0.869,
+        "det_recall": 0.565,
+        "unique": 93,
+        "tracker_fps": 3037
+      },
+      "no Kalman (last box)": {
+        "MOTA": 0.453,
+        "IDF1": 0.571,
+        "ID_switches": 97,
+        "det_precision": 0.814,
+        "det_recall": 0.605,
+        "unique": 89,
+        "tracker_fps": 4660
+      }
+    },
+    "MOT17-09": {
+      "frames": 525,
+      "detector_fps_cpu": 5.35,
+      "gt": {
+        "unique": 26,
+        "line": {
+          "in": 1,
+          "out": 10,
+          "total": 11
+        }
+      },
+      "full (Kalman + two-stage)": {
+        "MOTA": 0.557,
+        "IDF1": 0.509,
+        "ID_switches": 36,
+        "det_precision": 0.824,
+        "det_recall": 0.717,
+        "unique": 43,
+        "line": {
+          "in": 2,
+          "out": 8,
+          "total": 10
+        },
+        "tracker_fps": 1982
+      },
+      "no second stage": {
+        "MOTA": 0.594,
+        "IDF1": 0.536,
+        "ID_switches": 36,
+        "det_precision": 0.884,
+        "det_recall": 0.691,
+        "unique": 41,
+        "line": {
+          "in": 2,
+          "out": 9,
+          "total": 11
+        },
+        "tracker_fps": 2198
+      },
+      "no Kalman (last box)": {
+        "MOTA": 0.514,
+        "IDF1": 0.496,
+        "ID_switches": 43,
+        "det_precision": 0.787,
+        "det_recall": 0.715,
+        "unique": 41,
+        "line": {
+          "in": 3,
+          "out": 7,
+          "total": 10
+        },
+        "tracker_fps": 3516
+      }
+    },
+    "MOT17-10": {
+      "frames": 654,
+      "detector_fps_cpu": 5.86,
+      "gt": {
+        "unique": 57
+      },
+      "full (Kalman + two-stage)": {
+        "MOTA": 0.427,
+        "IDF1": 0.467,
+        "ID_switches": 87,
+        "det_precision": 0.855,
+        "det_recall": 0.522,
+        "unique": 90,
+        "tracker_fps": 1123
+      },
+      "no second stage": {
+        "MOTA": 0.395,
+        "IDF1": 0.47,
+        "ID_switches": 74,
+        "det_precision": 0.88,
+        "det_recall": 0.464,
+        "unique": 81,
+        "tracker_fps": 1279
+      },
+      "no Kalman (last box)": {
+        "MOTA": 0.425,
+        "IDF1": 0.458,
+        "ID_switches": 106,
+        "det_precision": 0.853,
+        "det_recall": 0.524,
+        "unique": 84,
+        "tracker_fps": 2224
+      }
+    },
+    "MOT17-11": {
+      "frames": 900,
+      "detector_fps_cpu": 6.21,
+      "gt": {
+        "unique": 70
+      },
+      "full (Kalman + two-stage)": {
+        "MOTA": 0.517,
+        "IDF1": 0.584,
+        "ID_switches": 20,
+        "det_precision": 0.839,
+        "det_recall": 0.642,
+        "unique": 70,
+        "tracker_fps": 1577
+      },
+      "no second stage": {
+        "MOTA": 0.537,
+        "IDF1": 0.605,
+        "ID_switches": 21,
+        "det_precision": 0.88,
+        "det_recall": 0.625,
+        "unique": 60,
+        "tracker_fps": 1802
+      },
+      "no Kalman (last box)": {
+        "MOTA": 0.507,
+        "IDF1": 0.599,
+        "ID_switches": 21,
+        "det_precision": 0.828,
+        "det_recall": 0.642,
+        "unique": 65,
+        "tracker_fps": 3058
+      }
+    },
+    "MOT17-13": {
+      "frames": 750,
+      "detector_fps_cpu": 5.79,
+      "gt": {
+        "unique": 104
+      },
+      "full (Kalman + two-stage)": {
+        "MOTA": 0.295,
+        "IDF1": 0.422,
+        "ID_switches": 31,
+        "det_precision": 0.912,
+        "det_recall": 0.329,
+        "unique": 67,
+        "tracker_fps": 2016
+      },
+      "no second stage": {
+        "MOTA": 0.258,
+        "IDF1": 0.388,
+        "ID_switches": 32,
+        "det_precision": 0.936,
+        "det_recall": 0.28,
+        "unique": 62,
+        "tracker_fps": 2495
+      },
+      "no Kalman (last box)": {
+        "MOTA": 0.287,
+        "IDF1": 0.383,
+        "ID_switches": 127,
+        "det_precision": 0.927,
+        "det_recall": 0.324,
+        "unique": 75,
+        "tracker_fps": 3575
+      }
+    }
+  }
+}

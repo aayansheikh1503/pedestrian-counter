@@ -1,0 +1,9 @@
+# Counting lines for the static-camera MOT17 sequences, in pixel coordinates
+# [[x1, y1], [x2, y2]] on the 1920x1080 frames. Chosen by plotting all
+# ground-truth foot trajectories and drawing a line across the main walkway.
+# The other train sequences (05, 10, 11, 13) are filmed from a moving camera,
+# where a fixed image line does not correspond to a fixed place on the ground,
+# so only unique-person counts are evaluated for them.
+MOT17-02: [[1000, 600], [1000, 1080]]
+MOT17-04: [[0, 700], [1920, 700]]
+MOT17-09: [[1000, 650], [1000, 1080]]
